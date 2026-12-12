@@ -42,4 +42,3 @@ Qiniu tests use the AWS SDK with mocked transport and never operate on live buck
 Tests use isolated data and do not need cloud credentials. Storage, DNS, cache and AI responses are simulated; these checks do not measure provider limits or validate a hosted deployment. Use actual entry points for behavior already covered by the smoke suite. Keep load experiments, source-text assertions and exact formatting snapshots out of the routine regressions unless the format itself is a supported interface.
 
 Update the relevant row and command here when changing coverage or test discovery.
-
